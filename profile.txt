@@ -9,4 +9,4 @@ Skills: MS Word, Basic Programming.
 Department: BS Computer Science
 Semester: 1st
 
-Goal: Learn Version Control
+Goal: Learn Git and GitHub
