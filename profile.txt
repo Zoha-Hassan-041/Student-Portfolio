@@ -5,3 +5,6 @@ Section: A
 
 About Me: I am a Computer Science student interested in learning programming, technology, and developing new skills.
 Skills: MS Word, Basic Programming.
+
+Department: BS Computer Science
+Semester: 1st
